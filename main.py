@@ -5,7 +5,9 @@ Writes the excuse — one line, 109 characters, inside the 160-character
 limit — to /output/entry.txt, byte-exact with no trailing newline.
 
 The gag: a key snapping in the lock turns "locked out" inside out —
-he was locked out of leaving his own house. Deadpan, specific, human.
+he was locked out of leaving his own house, so the excuse is literally
+true yet sounds impossible. Deadpan, specific, human; the final clause
+carries the punchline.
 """
 
 import os
